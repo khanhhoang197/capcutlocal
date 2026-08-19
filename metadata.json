@@ -1,0 +1,6 @@
+{
+  "name": "CapCut GPU - CUDA Desktop Video Editor",
+  "description": "Offline Desktop Video Editor optimized for NVIDIA GTX 1070 Ti with CUDA decode/scaling, NVENC hardware encoding, Real-ESRGAN AI upscaling, and WebGL timeline preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #0d1017;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #252f44;
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #3b82f6;
+  }
+
+  /* 7-Color Rainbow Flashing & Strobe Animation */
+  @keyframes rainbowFlash {
+    0%   { color: #ff0055; text-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055; }
+    15%  { color: #ff7700; text-shadow: 0 0 10px #ff7700, 0 0 20px #ff7700; }
+    30%  { color: #ffea00; text-shadow: 0 0 10px #ffea00, 0 0 20px #ffea00; }
+    45%  { color: #00ff66; text-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66; }
+    60%  { color: #00f0ff; text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff; }
+    75%  { color: #7000ff; text-shadow: 0 0 10px #7000ff, 0 0 20px #7000ff; }
+    90%  { color: #ff00aa; text-shadow: 0 0 10px #ff00aa, 0 0 20px #ff00aa; }
+    100% { color: #ff0055; text-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055; }
+  }
+
+  @keyframes rainbowWave {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+  }
+
+  @keyframes discoStrobe {
+    0%, 49% { opacity: 1; filter: brightness(1.8) drop-shadow(0 0 12px #38bdf8); }
+    50%, 100% { opacity: 0.85; filter: brightness(1.0); }
+  }
+
+  @keyframes firePulse {
+    0%, 100% { color: #ff3b30; text-shadow: 0 0 10px #ff9500, 0 0 20px #ff3b30; }
+    50% { color: #ffcc00; text-shadow: 0 0 15px #ff3b30, 0 0 30px #ff9500; }
+  }
+
+  .text-effect-rainbow-flash {
+    animation: rainbowFlash 1.2s infinite linear;
+  }
+
+  .text-effect-rainbow-wave {
+    background: linear-gradient(90deg, #ff0055, #ff7700, #ffea00, #00ff66, #00f0ff, #7000ff, #ff0055);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: rainbowWave 2.5s infinite linear;
+  }
+
+  .text-effect-disco-strobe {
+    animation: discoStrobe 0.25s infinite alternate;
+  }
+
+  .text-effect-fire-pulse {
+    animation: firePulse 0.8s infinite ease-in-out;
+  }
+
+  .text-effect-cyberpunk-glow {
+    color: #00f0ff !important;
+    text-shadow: 0 0 8px #00f0ff, 0 0 16px #ff00aa, 0 0 24px #ff00aa !important;
+  }
+
+  .text-effect-gold-luxury {
+    background: linear-gradient(135deg, #ffe066 0%, #d4af37 50%, #996515 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.8));
+  }
+
+  .text-effect-hologram-neon {
+    color: #e0f2fe !important;
+    text-shadow: 0 0 6px #38bdf8, 0 0 12px #818cf8, 0 0 20px #c084fc !important;
+  }
+}
+
+input[type="range"] {
+  height: 4px;
+}
